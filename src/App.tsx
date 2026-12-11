@@ -12,7 +12,6 @@ import CaseStudyDaiticsCdp from './pages/CaseStudyDaiticsCdp'
 import CaseStudyMvivaCvmaas from './pages/CaseStudyMvivaCvmaas'
 import CaseStudyRmnDolphin from './pages/CaseStudyRmnDolphin'
 import CaseStudyShopManage from './pages/CaseStudyShopManage'
-import PasswordGate from './components/PasswordGate'
 import About from './pages/About'
 import Contacts from './pages/Contacts'
 import Lab from './pages/Lab'
@@ -39,54 +38,10 @@ function App() {
           <Route path="/projects/hubbit" element={<CaseStudyHubbit />} />
           <Route path="/projects/lashic" element={<CaseStudyLashic />} />
           <Route path="/projects/emerson-deltav-psm" element={<CaseStudyEmerson />} />
-          <Route
-            path="/projects/daitics-cdp"
-            element={
-              <PasswordGate
-                slug="daitics-cdp"
-                title="Telco AI CDP"
-                subtitle="This case study describes an R&D platform."
-              >
-                <CaseStudyDaiticsCdp />
-              </PasswordGate>
-            }
-          />
-          <Route
-            path="/projects/mviva-cvmaas"
-            element={
-              <PasswordGate
-                slug="mviva-cvmaas"
-                title="mViva + CVMaaS"
-                subtitle="Enterprise campaign execution."
-              >
-                <CaseStudyMvivaCvmaas />
-              </PasswordGate>
-            }
-          />
-          <Route
-            path="/projects/rmn-dolphin"
-            element={
-              <PasswordGate
-                slug="rmn-dolphin"
-                title="RMN — Retail Media Network"
-                subtitle="Retail media network on first-party telco data."
-              >
-                <CaseStudyRmnDolphin />
-              </PasswordGate>
-            }
-          />
-          <Route
-            path="/projects/shop-manage"
-            element={
-              <PasswordGate
-                slug="shop-manage"
-                title="Shop & Manage — SIM & plan revamp"
-                subtitle="Consumer-facing plan management."
-              >
-                <CaseStudyShopManage />
-              </PasswordGate>
-            }
-          />
+          <Route path="/projects/daitics-cdp" element={<CaseStudyDaiticsCdp />} />
+          <Route path="/projects/mviva-cvmaas" element={<CaseStudyMvivaCvmaas />} />
+          <Route path="/projects/rmn-dolphin" element={<CaseStudyRmnDolphin />} />
+          <Route path="/projects/shop-manage" element={<CaseStudyShopManage />} />
           <Route path="/projects/:id" element={<ComingSoon title="Case Study" />} />
         </Routes>
       </div>

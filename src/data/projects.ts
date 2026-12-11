@@ -32,7 +32,6 @@ export const projects: Project[] = [
     image: dtxAicdp,
     imageAlt: 'Telco AI CDP authoring workspace',
     updating: false,
-    privateAccess: true,
     metrics: [
       { value: '12+', label: 'personas served through one Portal' },
       { value: '3 modes', label: 'Builder / Code / Authoring Agent over one canonical IR' },
@@ -47,7 +46,6 @@ export const projects: Project[] = [
     image: mvivaCvmaasCover,
     imageAlt: 'CVM as a service + Implementing mViva — cover art',
     updating: false,
-    privateAccess: true,
     metrics: [
       { value: 'Multi-team', label: 'hand-off chain compressed to one product pair' },
       { value: 'Self-serve', label: 'business teams now run their own campaigns' },
@@ -62,7 +60,6 @@ export const projects: Project[] = [
     image: rmnCover,
     imageAlt: 'RMN — Retail Media Network cover art',
     updating: false,
-    privateAccess: true,
     metrics: [
       { value: '+22%', label: 'projected media revenue uplift for the operator (Y1)' },
       { value: '−68%', label: 'campaign setup time — from days to hours' },
@@ -77,7 +74,6 @@ export const projects: Project[] = [
     image: shopManageCover,
     imageAlt: 'Shop & Manage Revamp — cover art',
     updating: false,
-    privateAccess: true,
     metrics: [
       { value: '2 drops', label: 'v1 shipped, then refined against real usage' },
       { value: 'Plan-first', label: 'the plan and the primary action, at the top' },
