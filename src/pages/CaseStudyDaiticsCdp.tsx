@@ -261,19 +261,29 @@ const CaseStudyDaiticsCdp = () => (
         {/* My role */}
         <section className="flex flex-col gap-4">
           <SectionLabel>My role</SectionLabel>
-          <SectionTitle id="role">What I owned, what I contributed to</SectionTitle>
+          <SectionTitle id="role">What I owned across the platform</SectionTitle>
           <Body>
-            I shaped the authoring paradigm end-to-end: the three-mode structure, the Builder’s
-            Form/Rules/Pipeline decomposition, the split between the Authoring Agent tab and the
-            ambient Co-Pilot sidebar, and the trust model — how an LLM-drafted artifact still moves
-            through the same deterministic gates as a human-authored one.
+            I led design across the whole AI CDP — not a slice of it. That meant owning the problem
+            from the start: user research and persona work across the ten roles, domain and
+            compliance constraints with the DPO advisor, information architecture, user flows and
+            wireframes for every authoring surface, and the interaction patterns the rest of the
+            team built against.
           </Body>
           <Body>
-            I worked in tight loops with the product owners, engineering leads, and the DPO advisor;
-            most of the design happened in FigJam and working sessions rather than polished decks.
-            Persona coverage across the 24 surfaces was a team effort; the two surfaces I go deep on
-            below — <strong>workflow authoring</strong> (Trait / Signal / Feature / Source) and the{' '}
-            <strong>ML Workbench</strong> — are the ones I led directly.
+            I built the design system for the platform in Claude and shared it in Storybook so
+            engineering could pick it up without a parallel Figma spec. From there, I designed
+            every module the CDP shipped — pipeline ordering, the injection component, workflow
+            ordering and orchestration, the ML workflows, identity resolution and PII rules, the
+            observability screens, and the smaller surfaces that stitch them together — 24
+            authoring surfaces across ten personas, all on the same canonical spec and the same
+            trust model.
+          </Body>
+          <Body>
+            To keep this case study readable <strong>and due to NDA</strong>, I go deep on only two
+            of them below — <strong>workflow authoring</strong> (Trait / Signal / Feature / Source)
+            and the <strong>ML Workbench</strong> — because they best show how the three-mode
+            paradigm, the audit trail, and the human/AI split actually land in product. The rest of
+            the modules follow the same patterns.
           </Body>
         </section>
 
